@@ -1,0 +1,55 @@
+body{
+    background-color: white;
+    margin: 0px;
+}
+header{
+    padding: 21px;
+    background-color: coral;
+}
+#alias{
+    box-shadow:2px 2px 2px  purple;
+    padding:5px;
+    border: 1px solid purple;
+    margin: 60px;
+}
+.alto{
+    width: 50%;
+}
+nav ul{
+    display: flex;
+    color: red;
+    list-style-type: none;
+    gap:10px;
+    justify-content: center;
+}
+nav ul a{
+    text-decoration: none;
+    color: crimson;
+    padding: 6px;
+    border-radius: 5px;
+}
+nav ul a:hover{
+    background-color: ;
+}
+footer{
+    background-color: red;
+    text-align: center;
+    padding: 6px;
+}
+h1{
+    color: rgb(62, 95, 95);
+}
+h2{
+    color: violet;
+}
+#hero{
+    display: flex;
+    box-shadow: 2px 2px 2px green;
+    border: 1px solid green;
+    margin: 25px;
+    border-radius: 5px;
+}
+.endo{
+    width: 30%;
+    border-radius: 50%;
+}
