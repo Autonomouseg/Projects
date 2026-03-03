@@ -15,18 +15,15 @@ header{
 .alto{
     width: 50%;
 }
-nav ul{
-    display: flex;
-    color: red;
+ul{
     list-style-type: none;
-    gap:10px;
     justify-content: center;
 }
-nav ul a{
+ul li{
     text-decoration: none;
     color: crimson;
-    padding: 6px;
-    border-radius: 5px;
+    display: inline;
+    margin: 10px;
 }
 nav ul a:hover{
     background-color: ;
@@ -52,4 +49,8 @@ h2{
 .endo{
     width: 30%;
     border-radius: 50%;
+}
+main{
+    max-width: 800px;
+    margin: 10px auto;
 }
