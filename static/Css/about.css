@@ -1,0 +1,21 @@
+body{
+    background-color: white;
+}
+header{
+    background-color: peru;
+    margin: 0px;
+    padding: 10px;
+};
+ul{
+    list-style-type: None;
+    text-align: center;
+}
+ul li{
+    display: inline;
+    color: green;
+    text-decoration: none;
+    margin-left: 50px ;
+    margin-right: 50px;
+    font-size: 15px;
+}
+    
